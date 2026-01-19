@@ -1,0 +1,41 @@
+.Container {
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 32px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.heading {
+  text-align: center;
+  font-size: 28px;
+  color: #252627;
+  margin-bottom: 24px;
+}
+
+.input {
+  display: block;
+  margin: 0 auto 32px auto;
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d7dfe9;
+  outline: none;
+  font-size: 14px;
+}
+
+.cardContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.list-container {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 24px;
+  width: 100%;
+  max-width: 800px;
+}
